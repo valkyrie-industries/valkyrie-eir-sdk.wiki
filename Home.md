@@ -11,7 +11,7 @@ All of these namespaces are conveniently wrapped up under EIRManager which initi
 
 In Unity, go to Window -> Package Manager -> Top left corner plus -> Add package from Git url. In the textbox, paste this link:
 
-https://github.com/valkyrie-industries/valkyrie-eir-sdk.git#v0.1.5-beta
+https://github.com/valkyrie-industries/valkyrie-eir-sdk.git
 
 This will install the package into your editor. In the Samples section of the package, in the Package Manager you can also find examples you can import.
 
