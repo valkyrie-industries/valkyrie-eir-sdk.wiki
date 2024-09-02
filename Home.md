@@ -3,7 +3,7 @@
 The eir SDK is a collection of APIs for the Unity Engine designed to make your experience controlling the eir Bands easy. In case you don't know, eir Bands is an innovative haptic wearable device which connects via Bluetooth Low Energy (BLE) to any application and applies current or electro-muscular stimulation (EMS) onto the user in response to the application.
 
 ## Overview of the SDK
-![](https://user-images.githubusercontent.com/94603650/189948389-a2d89ee9-bd32-442d-a674-f82862c6f34c.png)
+![189948389-a2d89ee9-bd32-442d-a674-f82862c6f34c](https://github.com/user-attachments/assets/2f205bfe-d6ab-4c66-96fd-83ffa5a6550d)
 
 All of these namespaces are conveniently wrapped up under EIRManager which initialises and communicates to each of them.
 
