@@ -25,3 +25,5 @@ This will install the package into your editor. In the Samples section of the pa
 Before starting with the SDK you will want to use the Valkyrie Tools button on the top toolbar to focus on and generate an EIR config which will allow use of eir SDK components.
 
 Enable "Custom Main Manifest" on the Android Player Settings.
+
+You can find a full setup guide [here](https://github.com/valkyrie-industries/valkyrie-eir-sdk/wiki/Setup-guide)
