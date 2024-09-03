@@ -4,7 +4,7 @@ The examples namespace and scenes contains 2 scenes which have example cases for
 
 The two scenes that are included are EIR Connection and Calibration Example and EIR Examples. 
 
-NOTE THAT THESE SCENES WILL NOT WORK WITHOUT FIRST DOWNLOADING XR INTERACTION TOOLKIT AND DOWNLOADING THE SAMPLE PACKAGE "Starter assets"
+Please find full setup instructions [here](https://github.com/valkyrie-industries/valkyrie-eir-sdk/wiki/Setup-guide).
 
 ## EIR Connection and Calibration Example
 
