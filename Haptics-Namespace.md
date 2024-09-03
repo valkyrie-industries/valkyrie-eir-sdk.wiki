@@ -1,3 +1,19 @@
+# Overview
+
+The Haptics Namespace primarily converts all intensities provided to it into a single function (ran once per frame) which is then sent to the Bluetooth Namespace. The Haptics Namespace also handles the alteration of calibration and Haptic Presets.
+
+# Calibration
+
+The calibration is the levels within which the intensities sent will be clamped. Calibration is represented by two numbers, the minimum and maximum possible limits the device will operate between. These limits are between 0 and 255. The minimum limit will be the smallest amount of current the eir Bands will deliver while active whereas the maximum limit will be the largest amount of current that will be delivered while the eir Bands are active.
+
+Intensities sent through HapticsManager are delivered as a float between 0 and 1. This float is then mapped to the user's calibration where the minimum will be 0 and the maximum will be 1. For example, if a user's calibration limits are minimum 0 and maximum 100 and an intensity of 0.5 is submitted, the actual output to the device will be 50.
+
+The HapticsManager provides several functions for tweaking calibration using an index. The index represents a selection of two limits that makes more sense to the user. Entering intensities 0-10 is recommended.
+
+This is used to restrict what intensities the user will experience during gameplay. Users with small arms will not need anywhere need anywhere near maximum calibration and could even hurt themselves whereas users with an enhanced fat layer may need a higher calibration to experience the same effect.
+
+# Haptic Presets
+
 ## What is a Haptic Preset?
 
 A Haptic Preset is the bread and butter of operating EIR without using any sort of physical interaction. Using a Haptic Presets you can apply a dynamic amount of EMS over a period of time. You can also change the intensity multiplier of a given preset to alter the output frame by frame. Haptic Presets are run by HapticPresetRunners, a component that is spawned by HapticManager. 
