@@ -1,0 +1,1 @@
+Here's how you can create a small project to get you familiar with the eir workflow.
