@@ -9,7 +9,7 @@ This will install the package into your editor. In the Samples section of the pa
 **Before starting with the SDK you will want to use the Valkyrie Tools button on the top toolbar to focus on and generate an EIR config which will allow use of eir SDK components. Tick each box under EIR Manager you want to include. If you don't know what to include, include them all. 
 Also ensure your Device Filter (on EIR Config) is set to "Valkyrie".**
 
-Enable "Custom Main Manifest", "Custom Main Gradle Template" and "Custom Grade Properties Template" in Project Settings -> Player -> Android -> Publishing. While you're in the Player section, go to Other Settings and make sure your Minimum API Level is set to Android 12.0 (API Level 32). These will ensure that everything is set up correctly while building for Quest 2.
+Enable "Custom Main Manifest", "Custom Main Gradle Template" and "Custom Gradle Properties Template" in Project Settings -> Player -> Android -> Publishing. While you're in the Player section, go to Other Settings and make sure your Minimum API Level is set to Android 12.0 (API Level 32). These will ensure that everything is set up correctly while building for Quest 2.
 
 In your Project Settings, go to XR Plugin management and press the button that will download the XR Plugin Selector package. After this is finished installing, go to the Android section and enable Initialize XR on Startup and tick the box labelled Oculus.
 
