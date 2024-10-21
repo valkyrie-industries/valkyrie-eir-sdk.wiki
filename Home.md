@@ -10,11 +10,11 @@ The eir SDK is a collection of APIs for the Unity Engine designed to make your e
 
 ## Overview of the SDK
 
-![EIR_SDK image](https://github.com/user-attachments/assets/c0f59e9f-b128-4a87-b72b-be21f92fdced)
+![eir SDK image](https://github.com/user-attachments/assets/c0f59e9f-b128-4a87-b72b-be21f92fdced)
 
-The EIR SDK is a codebase that allows developers to control eir bands via their own applications. It is currently entirely based within the Unity Engine. Any Unity-based android experience can communicate to eir bands using this SDK 
+The eir SDK is a codebase that allows developers to control eir bands via their own applications. It is currently entirely based within the Unity Engine. Any Unity-based android experience can communicate to eir bands using this SDK 
 
-EIR SDK consists of 4 Namespaces:
+eir SDK consists of 4 Namespaces:
 * EIR - Manager code
 * EIR.Interaction - Physical interactions in XR
 * EIR.Haptics - Muscle haptic and muscle stimulation signal control
