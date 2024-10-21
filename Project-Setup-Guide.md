@@ -1,3 +1,5 @@
+![](https://github.com/valkyrie-industries/valkyrie-eir-sdk/blob/main/Documentation%20Assets~/Logo.png)
+
 ## How do I deploy the eir SDK to my Unity project?
 
 1: Switch your project platform target to Android.
