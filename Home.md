@@ -1,3 +1,5 @@
+# ![Valkyrie Logo](https://github.com/valkyrie-industries/valkyrie-eir-sdk/blob/main/Documentation%20Assets~/Logo.png) **Valkyrie eir SDK**
+
 ## What is the eir SDK?
 
 The eir SDK is a collection of APIs for the Unity Engine that enable any developer to send commands to the eir Bands. 
