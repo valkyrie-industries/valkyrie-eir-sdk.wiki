@@ -24,3 +24,7 @@ eir SDK consists of 4 Namespaces:
 ## How do I deploy this to my Unity project?
 
 Check the [Project Setup Guide](https://github.com/valkyrie-industries/valkyrie-eir-sdk/wiki/Project-setup-guide) for full details.
+
+## Where can I find a detailed API reference?
+
+Follow [this link.](https://valkyrie-industries.github.io/valkyrie-eir-sdk/index.html)
