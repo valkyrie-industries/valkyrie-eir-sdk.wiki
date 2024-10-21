@@ -4,9 +4,7 @@ The eir SDK is a collection of APIs for the Unity Engine designed to make your e
 
 ## Overview of the SDK
 
-![eir sdk structure 2](https://github.com/user-attachments/assets/6394e8b7-20f0-4960-a32f-72812cbec478)
-
-All of these namespaces are conveniently wrapped up under EIRManager which initialises and communicates to each of them.
+![EIR_SDK image](https://github.com/user-attachments/assets/c0f59e9f-b128-4a87-b72b-be21f92fdced)
 
 ## Core Requirements
 
