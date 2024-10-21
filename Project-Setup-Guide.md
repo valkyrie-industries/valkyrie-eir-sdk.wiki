@@ -1,4 +1,4 @@
-![](https://github.com/valkyrie-industries/valkyrie-eir-sdk/blob/main/Documentation%20Assets~/Logo.png) **# Valkyrie eir SDK project setup guide**
+# ![Valkyrie Logo](https://github.com/valkyrie-industries/valkyrie-eir-sdk/blob/main/Documentation%20Assets~/Logo.png) **Valkyrie eir SDK project setup guide**
 
 ## How do I deploy the eir SDK to my Unity project?
 
