@@ -17,11 +17,12 @@ eir SDK is currently only available in the Unity Engine and only available for A
 
 ![eir SDK image](https://github.com/user-attachments/assets/c0f59e9f-b128-4a87-b72b-be21f92fdced)
 
-eir SDK consists of four namespaces and a Java based plugin:
+eir SDK consists of five namespaces and a Java based plugin:
 * EIR - Manager code
-* EIR.Interaction - Physical interactions in XR
-* EIR.Haptics - Muscle haptic and muscle stimulation signal control
-* EIR.Bluetooth - Communication control
+* EIR.Interaction - Translate physical interactions in XR into haptic signals
+* EIR.Haptics - Muscle haptic and muscle stimulation signal control and creation
+* EIR.Bluetooth - Controls communication with the device
+* EIR.Utilities - Utilities for the other namespaces
 * BLE Plugin - Plugin that relays commands and data from the Operating System Bluetooth to the eir SDK and vice versa
 
 Any of these namespaces can be disabled according to the developer's preference.
