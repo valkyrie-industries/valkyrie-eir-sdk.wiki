@@ -1,8 +1,8 @@
 ### Why aren't my eir Bands connecting in editor?
 
-Due to the way the BLE plugin works, we can currently only connect to the eir Bands while in an android APK. There are debug indicators for the amount of EMS output for the editor in the EIR Examples sample. Please build in order to test with real EMS.
+Due to the way the BLE plugin works, we can currently only connect to the eir Bands whilst compiled for android APK. There are debug indicators for the amount of EMS output for the editor in the EIR Examples sample. Please build in order to test with real EMS.
 
-### The connect button isn't working in the EIR Connection and Calibration Example?
+### The connect button isn't working in the EIR Connection and Calibration Example scene? (XR Projects only)
 
 This will be the case if not all of the SDK is enabled via EIR Config. Ensure Haptics, Communication and Interaction managers are enabled.
 
@@ -12,5 +12,4 @@ Ensure the Device Filter on EIR Config is set to "Valkyrie". Without this, the e
 
 ### The EIR Manager instance is null?
 
-Make sure "Auto Initialise" is ticked on EIR Config and ensure an instance of the EIRManager MonoBehaviour is present in the scene.
-
+Check "Auto Initialise" is ticked on EIR Config, or a script in your scene references EIRManager and directly calls Initialise. The EIRManager component must be present in your scene.
