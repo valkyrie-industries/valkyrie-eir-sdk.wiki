@@ -16,7 +16,9 @@ This is used to restrict what intensities the user will experience during their 
 
 # Configuration
 
-The eir Bands have two fields for configuration: Pulse width and frequency. Frequency affects how many pulses are emitted over the course of a second. Pulse Width affects the width of the pulses that are sent. Using [GenerateConfigSignal](https://valkyrie-industries.github.io/valkyrie-eir-sdk/db/de2/class_valkyrie_1_1_e_i_r_1_1_haptics_1_1_haptic_manager.html#ac9528bf05df50ad7fc5eeff0107e3e18) and then [SendConfigSignal](https://valkyrie-industries.github.io/valkyrie-eir-sdk/d6/d10/class_valkyrie_1_1_e_i_r_1_1_bluetooth_1_1_eir_bluetooth_bridge.html#a883ac2115781bcb812cdbf2a078af6db) from the EIR Bluetooth Namespace, it is possible to change these variables on the eir Bands. For safety reasons, it is not possible to go below 30hz frequency or below 30uS pulse width.
+The eir Bands have two fields for configuration: Pulse width and frequency. Frequency affects how many pulses are emitted over the course of a second. Pulse Width affects the width of the pulses that are sent. Altering these will change the way the EMS _feels_. In the EIR Examples Sample Package, configurations are used to provide recoil for guns and many other interesting feelings. Using [GenerateConfigSignal](https://valkyrie-industries.github.io/valkyrie-eir-sdk/db/de2/class_valkyrie_1_1_e_i_r_1_1_haptics_1_1_haptic_manager.html#ac9528bf05df50ad7fc5eeff0107e3e18) and then [SendConfigSignal](https://valkyrie-industries.github.io/valkyrie-eir-sdk/d6/d10/class_valkyrie_1_1_e_i_r_1_1_bluetooth_1_1_eir_bluetooth_bridge.html#a883ac2115781bcb812cdbf2a078af6db) from the EIR Bluetooth Namespace, it is possible to change these variables on the eir Bands. For safety reasons, it is not possible to go below 30hz frequency or below 30uS pulse width.
+
+The default device configuration is 0 gain, 100 frequency, 100 pulse width.
 
 Note that despite there being an option to configure the gain on the device, this is not functional and will be removed in a coming update. Altering the gain on the device does nothing even if you do change it.
 
