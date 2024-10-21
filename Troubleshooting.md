@@ -22,6 +22,11 @@ Ensure the second device is connected and showing a solid blue. Then wait for a 
 
 A solid red light indicates low battery. Please charge your devices.
 
-## My devices aren't outputting EMS/FES whilst plugged in charging.
+### My devices aren't outputting EMS/FES whilst plugged in charging.
 
 This is by design, eir devices do not output EMS/FES when plugged in to an external power supply for safety reasons.
+
+### My application cannot connect via bluetooth.
+
+Check to ensure 'Custom Main Manifest', 'Custom Main Gradle Template' and 'Custom Gradle Properties Template' are all enabled under player settings as per the documentation.
+Check to ensure requisite appliction permissions were not denied by the user and marked 'don't ask again'.
