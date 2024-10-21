@@ -1,16 +1,13 @@
 # Overview
 
-The Bluetooth Namespace is primarily used for communication with the eir Bands. It is passed all intensity information by HapticManager which it will then pass to the EIR_BLE plugin to be transmitted. For the majority of your eir Band usage the default system of passing intensities should suffice.
+The Bluetooth Namespace is primarily used for communication with the eir bands. Bluetooth Namespace functions receive all intensity information collected by HapticManager from EIRManager, and then pass this information to the EIR_BLE plugin. It also sends configuration information to the eir bands.
 
-# What is the "configuration"?
+# What is sent and retrieved from the eir Bands?
 
-The eir Bands have three parameters known as Pulse Width and Frequency and Gain that can be modified to form a Configuration. Gain currently does not function but Pulse Width and Frequency relate to the biphasic waveform that forms the current that the eir Bands output. Configuring these can make the eir Bands feel different. Examples are available in the EIR Examples Sample.
+For adjusting intensity and changing the current configuration, we write a single signal to the eir Bands. This is handled automatically after every frame or every second frame or every third frame depending on your EIRConfig settings.
 
-The default configuration is 0 gain, 100 frequency, 100 pulse width.
+When receiving an intensity signal, the levels of current emitted from the eir Bands will change. The eir Bands will continue to emit current until either they are told to emit no intensity by an intensity signal or they Bluetooth disconnect from their controlling device.
 
-In order to configure the device, call the function Communication.SendConfigSignal. For example:
-EIRManager.Instance.Communication.SendConfigSignal(EIRManager.Instance.Haptics.GenerateConfigSignal(gain, frequency, pulseWidth));
+When receiving a config signal, the levels are not changed but the internal configuration of the device is altered.
 
-# What is sent to the eir Bands?
-
-There are two commands sent to the eir Bands. One is to set the intensity for a given moment. The other is to set the configuration.
+At an interval set in EIRConfig, the device will send Vitals information back to EIRBluetoothBridge where it then sends messages to its registered handlers. This is how battery information is retrieved.
