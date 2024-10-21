@@ -1,21 +1,34 @@
 ## How do I deploy the eir SDK to my Unity project?
 
-In Unity, go to Window -> Package Manager -> Top left corner plus -> Add package from Git url. In the textbox, paste this link:
+1: Switch your project platform target to Android.
 
+_Note: The current version of the eir SDK only supports Android devices._
+
+2. Open the package manager, and select "Add package from git URL", and enter the following git link.
 https://github.com/valkyrie-industries/valkyrie-eir-sdk.git
 
-This will install the package into your editor. In the Samples section of the package, in the Package Manager you can also find examples you can import.
+Allow Unity to complete deployment of the package.
 
-**Before starting with the SDK you will want to use the Valkyrie Tools button on the top toolbar to focus on and generate an EIR config which will allow use of eir SDK components. Tick each box under EIR Manager you want to include. If you don't know what to include, include them all. 
-Also ensure your Device Filter (on EIR Config) is set to "Valkyrie".**
+2a: If deploying for an XR project, import the EIR Examples package under Samples. 
 
-Enable "Custom Main Manifest", "Custom Main Gradle Template" and "Custom Gradle Properties Template" in Project Settings -> Player -> Android -> Publishing. While you're in the Player section, go to Other Settings and make sure your Minimum API Level is set to Android 12.0 (API Level 32). These will ensure that everything is set up correctly while building for Quest 2.
+_Note: This is dependent on the following packages:_
+_* [Unity Input System](com.unity.inputsystem): 1.9.0 or later._
+_* [Universal Render Pipeline](com.unity.render-pipelines.universal): 14.0.1 or later._
 
-In your Project Settings, go to XR Plugin management and press the button that will download the XR Plugin Selector package. After this is finished installing, go to the Android section and enable Initialize XR on Startup and tick the box labelled Oculus.
+3. Navigate to Resources > Valkyrie Config > EIRConfig and validate that the plugin is configured to your project's needs.
+
+* To use the EIR devices, ensure 'Enable Haptics Manager' and 'Enable BT Communcation Manager' are both checked.
+* If your project is an XR project, select 'Enable Interaction Manager' to enable the SDK's XR interaction extensions.
+* Select 'Output Haptic Debug' if you wish to see more verbose logging during development.
+* Select the desired Bluetooth Send Frequency for your project. For XR projects, 'Every Second Frame' is recommended, for mobile devices 'Every Frame' is recommended.
+
+4. Navigate to Project Settings > Player > Publishing Settings. Ensure 'Custom Main Manifest', 'Custom Main Gradle Template' and 'Custom Gradle Properties Template' are checked. This allows the SDK to merge the requisite properties to enable Bluetooth communication.
+
+5. Navigate to Project Settings > Player > Other Settings. Set 'Minimum API Level' to API level 32. This is required to leverage the Bluetooth permissions required by the SDK.
+
+5a: If deploying for an XR project, import the XR Plugin Management package, check 'Initialize XR on Startup', and enable the Plug-in provider for your target device.
 
 ## How do I use the sample package?
-
-On EIR Config ensure you have enabled each toggle under EIR Manager and added "Valkyrie" to your Device Filter.
 
 In the Samples section of the package, in the Package Manager you can also find examples you can import. Press import and the examples will be imported into your project. Before attempting to use the examples, it is suggested you read the [overview](https://github.com/valkyrie-industries/valkyrie-eir-sdk/wiki/Examples-Namespace-and-Scenes) and ensure your EIR Config is set up as described above.
 
@@ -27,4 +40,4 @@ Add the EIR Connection and Calibration Example and EIR Examples scenes to your b
 
 Use the EIRManager prefab found in the Examples or just create an empty game object and put the EIRManager component on it. Ensure that all of the EIR SDK parts you intend to use are ticked on EIR Config.
 
-That's it! Now you can send any EIR related commands to EIRManager by using "EIRManager.instance". Check out the EIR Examples sample package for examples.
+That's it! Now you can send any EIR related commands to EIRManager by using "EIRManager.Instance". Check out the EIR Examples sample package for examples.
