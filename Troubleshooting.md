@@ -13,3 +13,15 @@ Ensure the Device Filter on EIR Config is set to "Valkyrie". Without this, the e
 ### The EIR Manager instance is null?
 
 Check "Auto Initialise" is ticked on EIR Config, or a script in your scene references EIRManager and directly calls Initialise. The EIRManager component must be present in your scene.
+
+### The battery indication is only showing for the right eir device. 
+
+Ensure the second device is connected and showing a solid blue. Then wait for a few seconds for the next device vitals read cycle, as the first cycle may only return vitals data for the right (master) device.
+
+### My EIR devices are showing solid red.
+
+A solid red light indicates low battery. Please charge your devices.
+
+## My devices aren't outputting EMS/FES whilst plugged in charging.
+
+This is by design, eir devices do not output EMS/FES when plugged in to an external power supply for safety reasons.
