@@ -1,6 +1,6 @@
 ### Why aren't my eir Bands connecting in editor?
 
-Due to the way the BLE plugin works, we can currently only connect to the eir Bands whilst compiled for android APK. There are debug indicators for the amount of EMS output for the editor in the EIR Examples sample. Please build in order to test with real EMS.
+Due to the way the BLE plugin works, we can currently only connect to the eir Bands whilst the application is deployed in an Android APK. There are debug indicators for the amount of EMS output for the editor in the EIR Examples sample. Please build in order to test with real EMS.
 
 ### The connect button isn't working in the EIR Connection and Calibration Example scene? (XR Projects only)
 
