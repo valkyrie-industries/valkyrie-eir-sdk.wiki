@@ -8,11 +8,11 @@ The eir SDK is a collection of APIs for the Unity Engine designed to make your e
 
 All of these namespaces are conveniently wrapped up under EIRManager which initialises and communicates to each of them.
 
-## Requirements
+## Core Requirements
 
-Unity 2022.3 or later.
-Android SDK 31 (Android 12) or later.
-Unity Android Module.
+* Unity 2022.3 or later.
+* Android SDK 31 (Android 12) or later.
+* Unity Android Module.
 
 ## How do I deploy this to my Unity project?
 
