@@ -2,11 +2,11 @@
 
 ## How do I deploy the eir SDK to my Unity project?
 
-1: Switch your project platform target to Android.
+1: Switch your project platform target to **Android**.
 
 _Note: The current version of the eir SDK only supports Android devices._
 
-2: Open the package manager, and select "Add package from git URL", and enter the following git link.
+2: Open the **package manager**, and select "Add package from git URL", and enter the following git link.
 https://github.com/valkyrie-industries/valkyrie-eir-sdk.git
 
 Allow Unity to complete deployment of the package.
@@ -16,17 +16,18 @@ Allow Unity to complete deployment of the package.
 _Note: This is dependent on the following packages:_
 _* [Unity Input System](com.unity.inputsystem): 1.9.0 or later._
 _* [Universal Render Pipeline](com.unity.render-pipelines.universal): 14.0.1 or later._
+_* If deploying for XR: [XR Plugin Management](com.unity.xr.management): 4.5.0 or later._
 
-3: Navigate to Resources > Valkyrie Config > EIRConfig and validate that the plugin is configured to your project's needs.
+3: Navigate to **Resources > Valkyrie Config > EIRConfig** and validate that the plugin is configured to your project's needs.
 
 * To use the EIR devices, ensure 'Enable Haptics Manager' and 'Enable BT Communcation Manager' are both checked.
 * If your project is an XR project, select 'Enable Interaction Manager' to enable the SDK's XR interaction extensions.
 * Select 'Output Haptic Debug' if you wish to see more verbose logging during development.
 * Select the desired Bluetooth Send Frequency for your project. For XR projects, 'Every Second Frame' is recommended, for mobile devices 'Every Frame' is recommended.
 
-4: Navigate to Project Settings > Player > Publishing Settings. Ensure 'Custom Main Manifest', 'Custom Main Gradle Template' and 'Custom Gradle Properties Template' are checked. This allows the SDK to merge the requisite properties to enable Bluetooth communication.
+4: Navigate to **Project Settings > Player > Publishing Settings**. Ensure '**Custom Main Manifest**', '**Custom Main Gradle Template**' and '**Custom Gradle Properties Template**' are checked. This allows the SDK to merge the requisite properties to enable Bluetooth communication.
 
-5: Navigate to Project Settings > Player > Other Settings. Set 'Minimum API Level' to API level 32. This is required to leverage the Bluetooth permissions required by the SDK.
+5: Navigate to **Project Settings > Player > Other Settings**. Set '**Minimum API Level**' to **API level 32**. This is required to leverage the Bluetooth permissions required by the SDK.
 
 5a: If deploying for an XR project, import the XR Plugin Management package, check 'Initialize XR on Startup', and enable the Plug-in provider for your target device.
 
