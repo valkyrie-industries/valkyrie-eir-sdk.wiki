@@ -33,11 +33,27 @@ _* If deploying for XR: [XR Plugin Management](com.unity.xr.management): 4.5.0 o
 
 ## How do I use the sample package?
 
-In the Samples section of the package, in the Package Manager you can also find examples you can import. Press import and the examples will be imported into your project. Before attempting to use the examples, it is suggested you read the [overview](https://github.com/valkyrie-industries/valkyrie-eir-sdk/wiki/Examples-Namespace-and-Scenes) and ensure your EIR Config is set up as described above.
+1: Follow the steps outlined under 'How do I deploy the eir SDK to my Unity project'. The example scenes are built for XR, so follow the steps required for XR.
 
-XR Interaction toolkit should be installed as a dependency with the main eir SDK package. In the Samples section of the XR Interaction Toolkit in the Package Manager, import the "Starter Assets" sample.
+2: Familiarise yourself with the documentation steps outlined under [Examples Namespace and Scenes](https://github.com/valkyrie-industries/valkyrie-eir-sdk/wiki/Examples-Namespace-and-Scenes).
 
-Add the EIR Connection and Calibration Example and EIR Examples scenes to your build settings, with Connection and Calibration being scene 0.
+3: Install the requisite dependencies. These are:
+
+_* [Unity Input System](com.unity.inputsystem): 1.9.0 or later._
+_* [Universal Render Pipeline](com.unity.render-pipelines.universal): 14.0.1 or later._
+_* If deploying for XR: [XR Plugin Management](com.unity.xr.management): 4.5.0 or later._
+
+4: Navigate to **Window > TextMeshPro > Import TMP Essential Resources**.
+
+_Note: If skipped, text will fail to render on buttons in the scene, but the example will still function.
+
+5: Open the **package manager**, navigate to the **Valkyrie EIR SDK** package, select **Samples** and import the **EIR Examples** package.
+
+6: Add the following scenes to the project's **Build Settings**:
+* EIR Connection and Calibration Example _at index 0._
+* EIR Examples scenes to your build settings _at index 1._
+
+7: Build and deploy the APK to a device with Bluetooth support.
 
 ## How do I start using eir SDK?
 
