@@ -30,6 +30,10 @@ Ensure 'Enable Interaction Manager' is enabled on EIR Config.
 
 This is by design, eir devices do not output EMS/FES when plugged in to an external power supply for safety reasons.
 
+### The camera in the Examples scene will not update position and rotation.
+
+Open the _package manager_, navigate to the **XR Interaction Toolkit** package, select **Samples** and import the **Starter Assets package**. Reload the scene.
+
 ### My application cannot connect via bluetooth.
 
 Check to ensure 'Custom Main Manifest', 'Custom Main Gradle Template' and 'Custom Gradle Properties Template' are all enabled under player settings as per the documentation.
