@@ -14,9 +14,9 @@ Allow Unity to complete deployment of the package.
 2a: If deploying for an XR project, import the EIR Examples package under Samples. 
 
 _Note: This is dependent on the following packages:_
-_* [Unity Input System](com.unity.inputsystem): 1.9.0 or later._
-_* [Universal Render Pipeline](com.unity.render-pipelines.universal): 14.0.1 or later._
-_* If deploying for XR: [XR Plugin Management](com.unity.xr.management): 4.5.0 or later._
+* _[Unity Input System](com.unity.inputsystem): 1.9.0 or later._
+* _[Universal Render Pipeline](com.unity.render-pipelines.universal): 14.0.1 or later._
+* _If deploying for XR: [XR Plugin Management](com.unity.xr.management): 4.5.0 or later._
 
 3: Navigate to **Resources > Valkyrie Config > EIRConfig** and validate that the plugin is configured to your project's needs.
 
@@ -39,21 +39,25 @@ _* If deploying for XR: [XR Plugin Management](com.unity.xr.management): 4.5.0 o
 
 3: Install the requisite dependencies. These are:
 
-_* [Unity Input System](com.unity.inputsystem): 1.9.0 or later._
-_* [Universal Render Pipeline](com.unity.render-pipelines.universal): 14.0.1 or later._
-_* If deploying for XR: [XR Plugin Management](com.unity.xr.management): 4.5.0 or later._
+* _[Unity Input System](com.unity.inputsystem): 1.9.0 or later._
+* _[Universal Render Pipeline](com.unity.render-pipelines.universal): 14.0.1 or later._
+* _If deploying for XR: [XR Plugin Management](com.unity.xr.management): 4.5.0 or later._
 
 4: Navigate to **Window > TextMeshPro > Import TMP Essential Resources**.
 
-_Note: If skipped, text will fail to render on buttons in the scene, but the example will still function.
+_Note: If skipped, text will fail to render on buttons in the scene, but the example will still function._
 
-5: Open the **package manager**, navigate to the **Valkyrie EIR SDK** package, select **Samples** and import the **EIR Examples** package.
+5: Open the **package manager**, navigate to the **XR Interaction Toolkit** package, select **Samples** and import the **Starter Assets** package.
 
-6: Add the following scenes to the project's **Build Settings**:
+_Note: If skipped, the application will not receive headset position and rotation data, and the camera position and rotation will not update._
+
+6: Open the **package manager**, navigate to the **Valkyrie EIR SDK** package, select **Samples** and import the **EIR Examples** package.
+
+7: Add the following scenes to the project's **Build Settings**:
 * EIR Connection and Calibration Example _at index 0._
 * EIR Examples scenes to your build settings _at index 1._
 
-7: Build and deploy the APK to a device with Bluetooth support.
+8: Build and deploy the APK to a device with Bluetooth support.
 
 ## How do I start using eir SDK?
 
