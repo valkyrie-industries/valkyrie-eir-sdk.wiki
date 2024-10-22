@@ -22,6 +22,10 @@ Ensure the second device is connected and showing a solid blue. Then wait for a 
 
 A solid red light indicates low battery. Please charge your devices.
 
+### Interactions are not working correctly in XR. Or the targets are not being hit.
+
+Ensure 'Enable Interaction Manager' is enabled on EIR Config.
+
 ### My devices aren't outputting EMS/FES whilst plugged in charging.
 
 This is by design, eir devices do not output EMS/FES when plugged in to an external power supply for safety reasons.
