@@ -38,3 +38,7 @@ Open the _package manager_, navigate to the **XR Interaction Toolkit** package, 
 
 Check to ensure 'Custom Main Manifest', 'Custom Main Gradle Template' and 'Custom Gradle Properties Template' are all enabled under player settings as per the documentation.
 Check to ensure requisite appliction permissions were not denied by the user and marked 'don't ask again'.
+
+### EIR Bluetooth Bridge is reporting the wrong connection state.
+
+Check your application flow has not initialised EIR Manager twice. Your script could be accessing a duplicate, dead instance of EIR Bluetooth Bridge. Any script which calls "EIRManager.Initialise()" should be prefixed with "if (!EIRManager.Initialised)".
