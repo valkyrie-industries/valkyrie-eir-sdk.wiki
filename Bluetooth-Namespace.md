@@ -11,3 +11,6 @@ When receiving an intensity signal, the levels of current emitted from the eir B
 When receiving a config signal, the levels are not changed but the internal configuration of the device is altered.
 
 At an interval set in EIRConfig, the device will send Vitals information back to EIRBluetoothBridge where it then sends messages to its registered handlers. This is how battery information is retrieved.
+
+> [!NOTE]
+> If the eir band devices are plugged in, they will automatically terminate the connection. The SDK will attempt to reconnect before notifying of a disconnection.
