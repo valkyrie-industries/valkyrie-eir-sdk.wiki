@@ -39,6 +39,7 @@ _Note: This is dependent on the following packages:_
    d: '~Disable stimulation test when lowering calibration~': Not applicable. To be removed from SDK.<br>
    e: '~Allow presets to run on device'~: Not applicable. Currently unavailable on EIR Firmware.<br>
    f: '~Cache Pulse Width and Frequency between application runs'~: Not applicable. To be removed from SDK.<br>
+   g: 'Overheat Warning Threshold': EirBluetoothBridge will invoke a static event notifying if the connected eir devices exceed the specified threshold (°C).<br>
 
 ## How do I use the sample package?
 
