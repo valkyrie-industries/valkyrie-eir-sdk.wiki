@@ -1,2 +1,2 @@
-![Valkyrie Logo](https://github.com/valkyrie-industries/valkyrie-eir-sdk/blob/main/Documentation%20Assets~/Logo.png)  eir SDK: v1.1.10. 
-[valkyrie-vr.com](https://www.valkyrie-vr.com/), 2025.
+![Valkyrie Logo](https://github.com/user-attachments/assets/b4a08c1f-395d-4392-b460-9f167e87f333)  eir SDK: v1.3.8. 
+[valkyrie-vr.com](https://www.valkyrie-vr.com/), 2026.
