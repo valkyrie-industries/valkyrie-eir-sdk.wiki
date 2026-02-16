@@ -1,4 +1,4 @@
-# ![Valkyrie Logo](https://github.com/valkyrie-industries/valkyrie-eir-sdk/blob/main/Documentation%20Assets~/Logo.png) **Valkyrie EIR SDK**
+# <img width="25" height="25" alt="eir bands logo" src="https://github.com/user-attachments/assets/f0800263-de92-4787-b501-95b1c25ca6dd" /> **Valkyrie EIR SDK**
 
 ## What is the EIR SDK?
 
