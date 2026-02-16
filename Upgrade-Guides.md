@@ -5,7 +5,7 @@ During some updates to the EIR SDK, you may find that compilation errors occur. 
 ## v1.3.8
 
 > [!IMPORTANT]  
-> Requires eir band firmware version: 1.0.6-2602 and after
+> Requires eir band firmware version: 1.0.6-2602 and after. If you require a firmware upgrade, please support@valkyrie-vr.com
 
 This version of the EIR SDK supports 4 different eirs simultaneously. All previously BodyPart specific commands are now sent by Band, so Band A is blue, Band B is purple, Band C is red, Band D is green. BodyPart is now an Interaction exclusive enum.
 
