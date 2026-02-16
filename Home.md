@@ -2,8 +2,8 @@
 
 ## What is the eir SDK?
 
-The eir SDK is a collection of APIs for the Unity Engine that enable any developer to send commands to the eir Bands. 
-eir Bands are an innovative haptic wearable device which connects via Bluetooth Low Energy (BLE) to any application that uses eir SDK. This connection can then be used to apply electro-muscular stimulation (EMS) onto the user in response to events in the application.
+The eir SDK is a collection of APIs for the Unity Engine that enable any developer to send commands to the eir bands. 
+The eir bands are an innovative haptic wearable device which connects via Bluetooth Low Energy (BLE) to any application that uses eir SDK. This connection can then be used to apply electro-muscular stimulation (EMS) onto the user in response to events in the application.
 
 > [!TIP]
 > [Latest Release v1.3.8](https://github.com/valkyrie-industries/valkyrie-eir-sdk/releases/tag/v1.3.8)
@@ -25,7 +25,7 @@ eir SDK consists of five namespaces and a Java based plugin:
 * EIR - Manager code
 * EIR.Interaction - Translate physical interactions in XR into haptic signals
 * EIR.Haptics - Signal control and creation
-* EIR.Bluetooth - Controls communication with the device
+* EIR.Bluetooth - Controls communication with the eir bands
 * EIR.Utilities - Utilities for the other namespaces, including configurations
 * BLE Plugin - Plugin that relays commands and data from the Operating System Bluetooth to the eir SDK and vice versa
 
