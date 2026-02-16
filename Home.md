@@ -23,13 +23,13 @@ The eir bands are an innovative haptic wearable device which connects via Blueto
 
 EIR SDK consists of five namespaces and a Java based plugin:
 * EIR - Manager code
-* EIR.Interaction - Translate physical interactions in XR into haptic signals
-* EIR.Haptics - Signal control and creation
-* EIR.Bluetooth - Controls communication with the eir bands
-* EIR.Utilities - Utilities for the other namespaces, including configurations
-* BLE Plugin - Plugin that relays commands and data from the Operating System Bluetooth to the EIR SDK and vice versa
+* EIR.Interaction - Translate physical interactions in (mostly in XR) into haptic signals
+* EIR.Haptics - Haptic signal control and creation
+* EIR.Bluetooth - Control communication with the eir bands
+* EIR.Utilities - Utilities for the other namespaces, including configuration
+* BLE Plugin - Plugin that relays commands and data from the EIR SDK to the Operating System's bluetooth API and vice versa
 
-Any of these namespaces can be disabled according to preferences. Interaction is disabled by default
+Interaction, Haptics and Bluetooth can be disabled according to user preference. Interaction is disabled by default.
 
 ## How do I deploy this to my Unity project?
 
