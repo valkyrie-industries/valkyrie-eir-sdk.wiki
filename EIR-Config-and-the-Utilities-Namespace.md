@@ -54,10 +54,6 @@ This defines whether the lower limits of the calibration are set or not. If not 
 
 This defines whether the Haptics Namespace allows 255 Pulse Width or 300 Pulse Width as the maximum.
 
-### Allow presets to run on device
-
-This enables a preproc which allows access to On Device Presets or ODP. This feature is actively in development and as such should be avoided at present. When finished, this feature will allow the application to request a HapticPreset for the device to run independently of the application provided a bluetooth connection is maintained.
-
 ### Overheat warning threshold (Degrees Centigrade)
 
 This denotes the maximum temperature the device is allowed to reach before the OnDeviceOverheat is called via IEIRBluetooth and stimulation is stopped.
@@ -83,3 +79,11 @@ This currently does nothing. Will be removed in future SDK versions
 ### Disable stimulation test when lowering calibration
 
 This currently does nothing. Will be removed in future SDK versions
+
+### Allowed Devices
+
+This relates to support for other EMS devices. At present it should be set to eir bands and then left. Multi device support is a WIP
+
+### Allow presets to run on device
+
+This enables a preproc which allows access to On Device Presets or ODP. This feature is actively in development and as such should be avoided at present. When finished, this feature will allow the application to request a HapticPreset for the device to run independently of the application provided a bluetooth connection is maintained.
