@@ -1,6 +1,6 @@
 # Overview
 
-The examples namespace and scenes contains 2 scenes which have example cases for eir Band usage. It's an optional sample that can be installed by installing the EIR Examples sample package via the Unity Package Manager. The Examples scenes are (currently) designed to be used in VR only.
+The examples namespace and scenes contains 3 scenes which have example cases for eir band usage. It's an optional sample that can be installed by installing the EIR Examples sample package via the Unity Package Manager. The Examples scenes are (currently) designed to be used in VR only, with the exception of Haptic Example which will also work on Android.
 
 # Requirements
 * VR Headset or other XR Device
@@ -13,16 +13,16 @@ Please find full setup instructions [here](https://github.com/valkyrie-industrie
 
 # Scenes
 
-The two scenes that are included are "EIR Connection and Calibration Example" and "EIR Examples". 
+The three scenes that are included are "EIR Connection and Calibration Example", "EIR Examples" and "Haptic Example". 
 
 ## EIR Connection and Calibration Example
 
-EIR Connection and Calibration Example has all the components required for connecting to the eir Bands using Bluetooth as well as calibrating and testing your applied calibration.
+EIR Connection and Calibration Example has all the components required for connecting to the eir bands using Bluetooth as well as calibrating and testing your applied calibration.
 
 In the scene is a singular panel with:
-* Battery indicators which will function when connected to eir Bands.
-* A standard Unity button with a SimpleConnection component which will connect to the nearest eir Bands.
-* A toggle which will globally enable or disable EMS output from the eir Bands.
+* Battery indicators which will function when connected to eir bands.
+* A standard Unity button with a SimpleConnection component which will connect to the nearest eir bands.
+* A toggle which will globally enable or disable EMS output from the eir bands.
 * Buttons for adjusting and calibrating to a comfortable level.
 * A button which will transfer you to EIR Examples after calibrating. Your eir connection will be maintained but you will need to put EIR Examples into your build settings
 
@@ -39,3 +39,7 @@ The sections are (from right to left):
 * Cable Machine - Pull the cables and feel the intensity increase as you pull the cables further from their mounts
 * Climbing Wall - Use these with the grip buttons to pull yourself up while feeling the eir Bands apply weight to your arms.
 * Punching bag and bubbles - These objects demonstrate the usage of Interactables. The punching bag will apply EMS when hit and the bubbles begin a preset on the hand that hit them.
+
+### Haptic Example
+
+This is simply the completed version of the tutorial listed [here](https://github.com/valkyrie-industries/valkyrie-eir-sdk/wiki/Starter-Project). It contains a simple explanation, two buttons to activate simple EMS and pie indicators to show the result.
