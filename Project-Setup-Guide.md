@@ -36,10 +36,7 @@ _Note: This is dependent on the following packages:_
    a: 'Use Duodecimal Indexing for Haptic Calibration': Specifies the calibration can be set in steps of 0-19 (20 steps). If unselected, calibration will be set in steps of 0-10 (11 steps).<br>
    b: 'Allow EMS Threshold for Calibration to exceed 0': If selected, the minimum stimulation level whilst outputting at a specified calibration will be non-zero. When unselected, the stimulation level always bottom out at zero.<br>
    c: 'Increase maximum Pulse Width to 300': Allows the eir device Pulse Width to exceed the default value of 255.<br>
-   d: '~Disable stimulation test when lowering calibration~': Not applicable. To be removed from SDK.<br>
-   e: '~Allow presets to run on device'~: Not applicable. Currently unavailable on EIR Firmware.<br>
-   f: '~Cache Pulse Width and Frequency between application runs'~: Not applicable. To be removed from SDK.<br>
-   g: 'Overheat Warning Threshold': EirBluetoothBridge will invoke a static event notifying if the connected eir devices exceed the specified threshold (°C).<br>
+   d: 'Overheat Warning Threshold': EirBluetoothBridge will invoke a static event notifying if the connected eir devices exceed the specified threshold (°C).<br>
 
 ## How do I use the sample package?
 
