@@ -1,11 +1,11 @@
 # Project Overview
 
-In this starter project we'll be trying out two different examples of eir band usage. The first will be a demo generally using the Haptics API. The second will be a demo using the Interaction namespace.
+In this starter project we'll be trying out an example of eir band usage.
 
 You must follow the [**Project Setup Guide**](https://github.com/valkyrie-industries/valkyrie-eir-sdk/wiki/Project-Setup-Guide) to set up a project before following this guide.
 
 
-## Example 1 : Haptics Namespace
+## Example 1 : Simple Haptic Preset
 
 It is **not necessary** to install the Samples Package before attempting this example. You will need the Haptics and Bluetooth Communication managers enabled via your EIRConfig (which can be found by pressing EIR Tools -> Highlight EIR Config).
 
@@ -15,7 +15,7 @@ If you are having trouble completing this project, please download the Sample Pa
 
 Within this example we are going to create a simple HapticPreset and then use simple key presses to make that preset trigger on either eir band.
 
-> [!TIP]
+> [!WARNING]
 > Unfortunately the Unity Input system upgrade means that you need to have the legacy input system enabled in order to use Input.GetKey. Explaining how to use the newer Input system is out of the scope of this tutorial but you will find it set up correctly in the completed scene under EIR Examples\StarterProject\Haptic Example
 
 Go to your Project window within Unity and create a new script file called "HapticExample". Also in the Project window, create a new scene. Load this new scene and create a gameobject in the Hierarchy. Attach HapticExample to the gameobject. Also add another gameobject to the scene and call this one "EIRManager". Attach the EIRManager script included with the eir SDK to it.
@@ -28,6 +28,7 @@ This will create a brand new HapticPreset and initalise it's value to be a defau
 
 In this case, the PresetType specified is RiseWaitFall. All HapticPresets are made up of HapticSegments which when "played" in sequence will output a changing intensity over time. RiseWaitFall is a default preset which uses three HapticSegments. The first is a segment that goes from zero to one. The second remains at one. The third goes from one back to zero. All of this will take place over the one second we specified in the CreateDefaultPresetFunction.
 
+<img width="558" height="371" alt="Rise wait fall png" src="https://github.com/user-attachments/assets/57c1609a-0ae1-4424-bfbe-215121a8208f" />
 
 Now, the HapticPreset alone cannot send intensity to the eir bands. For that we will need to setup a HapticPresetRunner. On the next line, write:
 
