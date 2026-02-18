@@ -22,6 +22,7 @@ _Note: This is dependent on the following packages:_
 
 * To use the EIR devices, ensure 'Enable Haptics Manager' and 'Enable BT Communcation Manager' are both checked.
 * If your project is an XR project, select 'Enable Interaction Manager' to enable the SDK's XR interaction extensions.
+* If your project is an XR project, switch the Deployment Type to XR
 * Under 'Build Targeting', select 'XR' or 'Mobile' depending on your target platform. 
 * Select 'Output Haptic Debug' if you wish to see more verbose logging during development.
 * Select the desired Bluetooth Send Frequency for your project. For XR projects, 'Every Second Frame' is recommended, for mobile devices 'Every Frame' is recommended.
