@@ -54,6 +54,7 @@ Using UI buttons, you can wire those same buttons up to public functions on your
 If you have the Sample Package downloaded, you can place the PieDisplay prefab in the scene to view the output intensity levels on a pie chart.
 
 HapticPresetRunners can also be:
+* Looped
 * Paused
 * Told to skip to a certain time in the HapticPreset
 * Have their intensity multiplied
