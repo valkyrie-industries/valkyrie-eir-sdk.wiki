@@ -33,7 +33,7 @@ _Note: This is dependent on the following packages:_
 
 5a: If deploying for an XR project, import the XR Plugin Management package, check 'Initialize XR on Startup', and enable the Plug-in provider for your target device.
 
-6: Set the EIR Device Properties required for your project:<br>
+6: Set the optional EIR Device Properties required for your project:<br>
    a: 'Use Duodecimal Indexing for Haptic Calibration': Specifies the calibration can be set in steps of 0-19 (20 steps). If unselected, calibration will be set in steps of 0-10 (11 steps).<br>
    b: 'Allow EMS Threshold for Calibration to exceed 0': If selected, the minimum stimulation level whilst outputting at a specified calibration will be non-zero. When unselected, the stimulation level always bottom out at zero.<br>
    c: 'Increase maximum Pulse Width to 300': Allows the eir device Pulse Width to exceed the default value of 255.<br>
@@ -41,7 +41,7 @@ _Note: This is dependent on the following packages:_
 
 ## How do I use the sample package?
 
-1: Follow the steps outlined under 'How do I deploy the eir SDK to my Unity project'. The example scenes are built for XR, so follow the steps required for XR.
+1: Follow the steps outlined under 'How do I deploy the eir SDK to my Unity project'. The example scenes are built for XR and Android, so follow the steps required for XR, except before building switch the platform on EIRConfig to the desired platform.
 
 2: Familiarise yourself with the documentation steps outlined under [Examples Namespace and Scenes](https://github.com/valkyrie-industries/valkyrie-eir-sdk/wiki/Examples-Namespace-and-Scenes).
 
