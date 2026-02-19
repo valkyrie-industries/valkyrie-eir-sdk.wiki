@@ -63,7 +63,8 @@ _Note: If skipped, the application will not receive headset position and rotatio
 
 7: Add the following scenes to the project's **Build Settings**:
 * EIR Connection and Calibration Example _at index 0._
-* EIR Examples scenes to your build settings _at index 1._
+* EIR Examples _at index 1._
+* Haptic Example _at index 2._ 
 
 8: Build and deploy the APK to a device with Bluetooth support.
 
