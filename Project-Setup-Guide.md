@@ -29,6 +29,13 @@ _Note: This is dependent on the following packages:_
 
 4: Navigate to **Project Settings > Player > Publishing Settings**. Ensure '**Custom Main Manifest**', '**Custom Main Gradle Template**' and '**Custom Gradle Properties Template**' are checked. This allows the SDK to merge the requisite properties to enable Bluetooth communication.
 
+> [!WARNING]
+> Newer Unity versions have made changes to the manifest system. If you experience issues, copying the manifest file from Packages/com.valkyrieindustries.eirsdk/Runtime/Plugins/Android into Assets/Plugins/Android can help. If you do this, ensure that you also change PlayerSettings -> Application Entry Point to Activity, not Game.
+> If this is set up incorrectly you may see issues with:
+> * Gradle errors on build
+> * Crashes on Bluetooth connection 
+> * Being unable to run the resulting APK after it's installed.
+
 5: Navigate to **Project Settings > Player > Other Settings**. Set '**Minimum API Level**' to **API level 32**. This is required to leverage the Bluetooth permissions required by the SDK.
 
 5a: If deploying for an XR project, import the XR Plugin Management package, check 'Initialize XR on Startup', and enable the Plug-in provider for your target device.
