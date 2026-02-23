@@ -27,14 +27,18 @@ _Note: This is dependent on the following packages:_
 * Select 'Output Haptic Debug' if you wish to see more verbose logging during development.
 * Select the desired Bluetooth Send Frequency for your project. For XR projects, 'Every Second Frame' is recommended, for mobile devices 'Every Frame' is recommended.
 
-4: Navigate to **Project Settings > Player > Publishing Settings**. Ensure '**Custom Main Manifest**', '**Custom Main Gradle Template**' and '**Custom Gradle Properties Template**' are checked. This allows the SDK to merge the requisite properties to enable Bluetooth communication.
+4: Navigate to **Project Settings > Player > Publishing Settings**. Ensure '**Custom Main Gradle Template**' and '**Custom Gradle Properties Template**' are checked. This allows the SDK to merge the requisite properties to enable Bluetooth communication.
 
-> [!WARNING]
-> Newer Unity versions have made changes to the manifest system. If you experience issues, copying the manifest file from Packages/com.valkyrieindustries.eirsdk/Runtime/Plugins/Android into Assets/Plugins/Android can help. If you do this, ensure that you also change PlayerSettings -> Application Entry Point to Activity, not Game.
-> If this is set up incorrectly you may see issues with:
-> * Gradle errors on build
-> * Crashes on Bluetooth connection 
-> * Being unable to run the resulting APK after it's installed.
+Copy the manifest file from Packages/com.valkyrieindustries.eirsdk/Runtime/Plugins/Android 
+into Assets/Plugins/Android. 
+
+Ensure that you also change PlayerSettings -> Application Entry Point to Activity, not Game.
+
+If this is set up incorrectly you may see issues with:
+* Gradle errors on build
+* Crashes on Bluetooth connection 
+* Being unable to run the resulting APK after it's installed.
+* Missing java class errors while attempting Bluetooth connection
 
 5: Navigate to **Project Settings > Player > Other Settings**. Set '**Minimum API Level**' to **API level 32**. This is required to leverage the Bluetooth permissions required by the SDK.
 
