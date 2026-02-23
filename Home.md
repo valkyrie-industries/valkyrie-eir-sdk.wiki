@@ -13,7 +13,7 @@ The eir bands are an innovative haptic wearable device which connects via Blueto
 
 ## Core Requirements
 
-* Unity 2022.3 or later. _Now supports Unity 6 from EIR SDK v1.1.9_.
+* Unity 6 or later
 * Android SDK 31 (Android 12) or later.
 * Unity Android Module.
 
