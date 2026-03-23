@@ -9,10 +9,7 @@ The eir bands are an innovative haptic wearable device which connects via Blueto
 > [Latest Release](https://github.com/valkyrie-industries/valkyrie-eir-sdk/releases)
 
 > [!IMPORTANT]
-> EIR SDK is currently only available in the Unity Engine and only available for Android deployments. 
-
-> [!IMPORTANT]
-There is a pre-release available that allows eir band usage on Windows without Unity or Android, find more details in the [Using EIR_BLE_WIN page](https://github.com/valkyrie-industries/valkyrie-eir-sdk/wiki/Using-EIR_BLE_WIN)
+> EIR SDK is currently only available in the Unity Engine and only available for Android deployments, **however** there is a pre-release available that allows eir band usage on Windows without Unity or Android, find more details in the [Using EIR_BLE_WIN page](https://github.com/valkyrie-industries/valkyrie-eir-sdk/wiki/Using-EIR_BLE_WIN)
 
 ## Core Requirements
 
